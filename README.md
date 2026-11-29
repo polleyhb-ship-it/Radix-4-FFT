@@ -1,0 +1,2 @@
+# Radix-4-FFT
+True radix-4 FFT in c, around 20% faster than comparable radix-2 FFT
